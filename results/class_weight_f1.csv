@@ -1,0 +1,7 @@
+scenario,model,balanced,none
+all features,Decision tree,0.6305591457766309,0.6442821607271405
+all features,Logistic regression,0.6114942914915779,0.49661416773210754
+all features,Random forest,0.6728975735202634,0.6284284169937695
+without PageValues,Decision tree,0.38380794342810026,0.24870441606634155
+without PageValues,Logistic regression,0.3915104679150524,0.06337614936143865
+without PageValues,Random forest,0.4237261158894478,0.11911237528603155

@@ -22,6 +22,8 @@ already there. Tables and plots go into results.
 - Encoding categorical features and scaling numeric features
 - Five-fold cross-validation for a majority baseline and four classifiers
 - A comparison with and without PageValues
+- Grid search over some settings (including class weghts)
+- Final model is chosen using mean purchase-class F1, then evaluated on test set (metrics, confusion matrix, ROC curve, permutation importance)
 
 
 ## Notes
